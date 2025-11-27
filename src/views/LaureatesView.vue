@@ -35,7 +35,7 @@
         :disabled="loading"
         class="btn btn-primary"
       >
-        {{ loading ? '⏳' : '🔄' }}
+        {{ loading ? 'Загрузка' : 'Обновить' }}
       </button>
     </div>
 
